@@ -1,0 +1,99 @@
+{
+  "sample": true,
+  "shops": [
+    {
+      "name": "Kamau Hardware & Electricals",
+      "town": "Kiambu town",
+      "landmark": "Near the main stage",
+      "lat": -1.1719,
+      "lng": 36.8349,
+      "whatsapp": "254700000001",
+      "categories": [
+        "hardware",
+        "electricals"
+      ]
+    },
+    {
+      "name": "Bright Spark Electricals",
+      "town": "Kiambu town",
+      "landmark": "Along Kiambu Road",
+      "lat": -1.1708,
+      "lng": 36.8368,
+      "whatsapp": "254700000002",
+      "categories": [
+        "electricals"
+      ]
+    },
+    {
+      "name": "Mwangi Plumbing & Paint",
+      "town": "Kiambu town",
+      "landmark": "Behind the market",
+      "lat": -1.1726,
+      "lng": 36.8341,
+      "whatsapp": "254700000003",
+      "categories": [
+        "hardware",
+        "plumbing",
+        "paint"
+      ]
+    },
+    {
+      "name": "TechPoint Accessories",
+      "town": "Kiambu town",
+      "landmark": "Above the bus stage",
+      "lat": -1.1711,
+      "lng": 36.8359,
+      "whatsapp": "254700000004",
+      "categories": [
+        "phones"
+      ]
+    },
+    {
+      "name": "Kiambu Family Chemist",
+      "town": "Kiambu town",
+      "landmark": "Opposite the bank",
+      "lat": -1.1716,
+      "lng": 36.8352,
+      "whatsapp": "254700000005",
+      "categories": [
+        "pharmacy"
+      ]
+    },
+    {
+      "name": "Ndumberi Hardware Mart",
+      "town": "Ndumberi",
+      "landmark": "Ndumberi shopping centre",
+      "lat": -1.1851,
+      "lng": 36.8268,
+      "whatsapp": "254700000007",
+      "categories": [
+        "hardware",
+        "electricals",
+        "paint"
+      ]
+    },
+    {
+      "name": "Wanjiru Phone Gadgets",
+      "town": "Ndumberi",
+      "landmark": "Next to the matatu stage",
+      "lat": -1.1856,
+      "lng": 36.8279,
+      "whatsapp": "254700000008",
+      "categories": [
+        "phones",
+        "electricals"
+      ]
+    },
+    {
+      "name": "Ndumberi Pharmacy",
+      "town": "Ndumberi",
+      "landmark": "Main road",
+      "lat": -1.1848,
+      "lng": 36.8262,
+      "whatsapp": "254700000009",
+      "categories": [
+        "pharmacy"
+      ]
+    }
+  ]
+}
