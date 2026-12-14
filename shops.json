@@ -10,7 +10,8 @@
     "lat": -1.170631,
     "lng": 36.827716,
     "hours": "7AM-7:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "fredstar",
@@ -23,7 +24,8 @@
     "lat": -1.170692,
     "lng": 36.827871,
     "hours": "8AM-5PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "summer-land-technical-services",
@@ -36,7 +38,8 @@
     "lat": -1.170071,
     "lng": 36.828078,
     "hours": "7AM-8PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "mothua-electronics-shop",
@@ -49,7 +52,8 @@
     "lat": -1.170475,
     "lng": 36.827821,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "shakers-electricals",
@@ -62,7 +66,8 @@
     "lat": -1.169831,
     "lng": 36.827738,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "pekiwe-electricals",
@@ -75,7 +80,8 @@
     "lat": -1.170034,
     "lng": 36.827665,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "loft-tech-cyber",
@@ -88,7 +94,8 @@
     "lat": -1.170465,
     "lng": 36.827776,
     "hours": "7AM-9PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "mbt-electronics-safaricom-shop",
@@ -101,7 +108,8 @@
     "lat": -1.171058,
     "lng": 36.828034,
     "hours": "8AM-9PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "cesscom-wireless-ltd",
@@ -114,7 +122,8 @@
     "lat": -1.170511,
     "lng": 36.828019,
     "hours": "7:30AM-8PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "smart-phones-haven",
@@ -127,7 +136,8 @@
     "lat": -1.169158,
     "lng": 36.826955,
     "hours": "7:30AM-8PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "gift-electricals",
@@ -140,7 +150,8 @@
     "lat": -1.164129,
     "lng": 36.82311,
     "hours": "8AM-9PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Ndumberi"
   },
   {
     "id": "jadon-v-electricals",
@@ -153,7 +164,8 @@
     "lat": -1.1645,
     "lng": 36.8235,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Ndumberi"
   },
   {
     "id": "cleanshelf-supermarket",
@@ -166,7 +178,8 @@
     "lat": -1.170044,
     "lng": 36.827154,
     "hours": "7AM-9:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "naivas-supermarket",
@@ -179,7 +192,8 @@
     "lat": -1.164937,
     "lng": 36.824226,
     "hours": "8AM-8:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Ndumberi"
   },
   {
     "id": "kiambu-mall",
@@ -192,7 +206,8 @@
     "lat": -1.1655,
     "lng": 36.8245,
     "hours": "8AM-9PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Ndumberi"
   },
   {
     "id": "quickmart-kiambu",
@@ -205,7 +220,8 @@
     "lat": -1.171,
     "lng": 36.828,
     "hours": "8AM-9PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kamindi-supermarket",
@@ -218,20 +234,8 @@
     "lat": -1.170475,
     "lng": 36.827982,
     "hours": "8AM-9PM",
-    "status": "Active"
-  },
-  {
-    "id": "b-n-b-bakers",
-    "name": "B n b Bakers",
-    "category": "Wholesaler",
-    "subcategory": "Wholesale Bakery",
-    "address": "810 Kamiti Rd",
-    "landmark": "Near Kamiti Rd",
-    "phone": "+254727280136",
-    "lat": -1.18213,
-    "lng": 36.894119,
-    "hours": "8AM-6:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kiambu-market-wholesalers",
@@ -244,7 +248,8 @@
     "lat": -1.168945,
     "lng": 36.827153,
     "hours": "6AM-6PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "biashara-st-wholesalers",
@@ -257,7 +262,8 @@
     "lat": -1.1705,
     "lng": 36.8278,
     "hours": "7AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kiambu-level-5-hospital",
@@ -270,7 +276,8 @@
     "lat": -1.171321,
     "lng": 36.830251,
     "hours": "24 Hours",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kiambu-specialists-doctors-plaza",
@@ -283,7 +290,8 @@
     "lat": -1.172213,
     "lng": 36.829689,
     "hours": "9AM-5PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kingsleay-medical-services",
@@ -296,7 +304,8 @@
     "lat": -1.168777,
     "lng": 36.827315,
     "hours": "8AM-8PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "st-mark-medical-clinic",
@@ -309,7 +318,8 @@
     "lat": -1.170146,
     "lng": 36.82754,
     "hours": "6AM-8PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "bethel-child-clinic",
@@ -322,7 +332,8 @@
     "lat": -1.169569,
     "lng": 36.82687,
     "hours": "8AM-6PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "eye-and-ent-clinic",
@@ -335,7 +346,8 @@
     "lat": -1.171036,
     "lng": 36.830436,
     "hours": "8:30AM-4PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "equity-afia-kiambu",
@@ -348,7 +360,8 @@
     "lat": -1.1702,
     "lng": 36.8274,
     "hours": "8AM-6PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "saint-bridget-hospital",
@@ -361,7 +374,8 @@
     "lat": -1.171,
     "lng": 36.829,
     "hours": "24 Hours",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "trendz-fashion",
@@ -374,7 +388,8 @@
     "lat": -1.170543,
     "lng": 36.827869,
     "hours": "10AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "runjuest-cloth-shop",
@@ -387,7 +402,8 @@
     "lat": -1.170629,
     "lng": 36.827911,
     "hours": "8AM-6:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "city-boutique",
@@ -400,7 +416,8 @@
     "lat": -1.170573,
     "lng": 36.827973,
     "hours": "8AM-6PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "meek-merchandise",
@@ -413,20 +430,8 @@
     "lat": -1.170458,
     "lng": 36.827779,
     "hours": "8AM-8PM",
-    "status": "Active"
-  },
-  {
-    "id": "wemmshi",
-    "name": "Wemmshi",
-    "category": "Clothes",
-    "subcategory": "Clothing Store",
-    "address": "Kiambu Rd Thindigua",
-    "landmark": "Thindigua",
-    "phone": "+254112871220",
-    "lat": -1.203939,
-    "lng": 36.833433,
-    "hours": "8:30AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "jubilee-stalls-baby-clothing",
@@ -439,7 +444,8 @@
     "lat": -1.170504,
     "lng": 36.827842,
     "hours": "8AM-7:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kiambu-mitumba-market",
@@ -452,7 +458,8 @@
     "lat": -1.169,
     "lng": 36.8271,
     "hours": "7AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "hazazend-beauty-parlour",
@@ -465,7 +472,8 @@
     "lat": -1.170475,
     "lng": 36.827982,
     "hours": "9AM-7:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "delaine-beauty",
@@ -478,7 +486,8 @@
     "lat": -1.170418,
     "lng": 36.828187,
     "hours": "8AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kate-beauty-salon",
@@ -491,7 +500,8 @@
     "lat": -1.17018,
     "lng": 36.828167,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "wa-mungai-salon",
@@ -504,7 +514,8 @@
     "lat": -1.170143,
     "lng": 36.828137,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "marwa-salon",
@@ -517,7 +528,8 @@
     "lat": -1.170308,
     "lng": 36.828198,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "signature-salon",
@@ -530,7 +542,8 @@
     "lat": -1.17016,
     "lng": 36.82814,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "wairimu-salon",
@@ -543,33 +556,8 @@
     "lat": -1.170148,
     "lng": 36.828135,
     "hours": null,
-    "status": "Active"
-  },
-  {
-    "id": "the-glamour-executive-barber-shop",
-    "name": "The Glamour Executive Barber Shop",
-    "category": "Beauty",
-    "subcategory": "Barber Shop",
-    "address": "76 Kiambu Rd Near Thindigua Catholic Church",
-    "landmark": "Thindigua Catholic Church",
-    "phone": "+254768109999",
-    "lat": -1.204284,
-    "lng": 36.833737,
-    "hours": "7:30AM-8PM",
-    "status": "Active"
-  },
-  {
-    "id": "611-barber-and-spa",
-    "name": "611 Barber and Spa",
-    "category": "Beauty",
-    "subcategory": "Barber and Spa",
-    "address": "Tandeo Business Center Kamiti Rd",
-    "landmark": "Tandeo Center",
-    "phone": "+254742241136",
-    "lat": -1.187227,
-    "lng": 36.895205,
-    "hours": "8:30AM-10PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "equity-bank-kiambu-branch",
@@ -582,7 +570,8 @@
     "lat": -1.170251,
     "lng": 36.827428,
     "hours": "8AM-4:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kcb-kiambu-branch",
@@ -595,7 +584,8 @@
     "lat": -1.172268,
     "lng": 36.829964,
     "hours": "9AM-5PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "cooperative-bank-kiambu",
@@ -608,7 +598,8 @@
     "lat": -1.170815,
     "lng": 36.827836,
     "hours": "9AM-5PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "k-unity-sacco",
@@ -621,7 +612,8 @@
     "lat": -1.1705,
     "lng": 36.8278,
     "hours": "8AM-4PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "absa-bank-kiambu",
@@ -634,20 +626,8 @@
     "lat": -1.1708,
     "lng": 36.8279,
     "hours": "8:30AM-4PM",
-    "status": "Active"
-  },
-  {
-    "id": "twovets-agrovet",
-    "name": "Twovets Agrovet",
-    "category": "Agrovet",
-    "subcategory": "Agrovet",
-    "address": "Cross Range Complex Railway Lane Kiambu",
-    "landmark": "Cross Range Complex",
-    "phone": "+254729518999",
-    "lat": -1.14889,
-    "lng": 36.960852,
-    "hours": "7:30AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "maclicks-agrovet",
@@ -660,7 +640,8 @@
     "lat": -1.171716,
     "lng": 36.829059,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "chemist-laboratory-and-agrovet",
@@ -673,7 +654,8 @@
     "lat": -1.170213,
     "lng": 36.827686,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "waruires-chemist",
@@ -686,7 +668,8 @@
     "lat": -1.169077,
     "lng": 36.826972,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "peflo-hardware",
@@ -699,7 +682,8 @@
     "lat": -1.170478,
     "lng": 36.827787,
     "hours": "8AM-6PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "makanja-enterprises-ltd",
@@ -712,7 +696,8 @@
     "lat": -1.170004,
     "lng": 36.82774,
     "hours": "7AM-6PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "miracle-timberyard",
@@ -725,7 +710,8 @@
     "lat": -1.170748,
     "lng": 36.827798,
     "hours": "9AM-5PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "pluma-plumbing-materials",
@@ -738,7 +724,8 @@
     "lat": -1.170132,
     "lng": 36.828187,
     "hours": "8AM-6:30PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "kiambu-electricals",
@@ -751,7 +738,8 @@
     "lat": -1.16986,
     "lng": 36.827888,
     "hours": "8AM-7PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "terrazo-materials-ltd",
@@ -764,7 +752,8 @@
     "lat": -1.170405,
     "lng": 36.827535,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "dylarene-traders",
@@ -777,7 +766,8 @@
     "lat": -1.170729,
     "lng": 36.828074,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "pefto-hardware-ndumberi",
@@ -790,7 +780,8 @@
     "lat": -1.164511,
     "lng": 36.823464,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Ndumberi"
   },
   {
     "id": "rehoboth-gen-hardware",
@@ -803,20 +794,8 @@
     "lat": -1.1645,
     "lng": 36.8235,
     "hours": null,
-    "status": "Active"
-  },
-  {
-    "id": "thindigua-general-hardware",
-    "name": "Thindigua General Hardware",
-    "category": "Hardware",
-    "subcategory": "General Hardware",
-    "address": "Kiambu Rd Thindigua",
-    "landmark": "Thindigua",
-    "phone": null,
-    "lat": -1.2039,
-    "lng": 36.8334,
-    "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Ndumberi"
   },
   {
     "id": "hero-general-merchant",
@@ -829,7 +808,8 @@
     "lat": -1.1706,
     "lng": 36.8278,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "emirates-sports-lounge",
@@ -842,33 +822,8 @@
     "lat": -1.172648,
     "lng": 36.830592,
     "hours": null,
-    "status": "Active"
-  },
-  {
-    "id": "2gs-lounge",
-    "name": "2Gs Lounge",
-    "category": "Club Lounge",
-    "subcategory": "Lounge",
-    "address": "Kirigiti Kiambu",
-    "landmark": "Kirigiti",
-    "phone": "+254725131175",
-    "lat": -1.17184,
-    "lng": 36.843779,
-    "hours": null,
-    "status": "Active"
-  },
-  {
-    "id": "zentora-lounge",
-    "name": "Zentora Lounge",
-    "category": "Club Lounge",
-    "subcategory": "Lounge",
-    "address": "Kiambu Town",
-    "landmark": "Near Kiambu Town",
-    "phone": null,
-    "lat": -1.18553,
-    "lng": 36.839195,
-    "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "ozone-resort-kiambu",
@@ -881,7 +836,8 @@
     "lat": -1.173063,
     "lng": 36.83136,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "reymark-rooftop-lounge",
@@ -894,7 +850,8 @@
     "lat": -1.168961,
     "lng": 36.827118,
     "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "falcons-view-delicacies",
@@ -907,7 +864,8 @@
     "lat": -1.170481,
     "lng": 36.827781,
     "hours": "6AM-9PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "muhonja-bar-and-restaurant",
@@ -920,7 +878,8 @@
     "lat": -1.171057,
     "lng": 36.828038,
     "hours": "9AM-5PM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "renzo-coffee-shop",
@@ -933,7 +892,8 @@
     "lat": -1.171059,
     "lng": 36.828038,
     "hours": "7AM-12AM",
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   },
   {
     "id": "hatchers-inn-kiambu-road",
@@ -946,19 +906,7 @@
     "lat": -1.171164,
     "lng": 36.828198,
     "hours": "9AM-5PM",
-    "status": "Active"
-  },
-  {
-    "id": "the-pelikan-village",
-    "name": "The Pelikan Village",
-    "category": "Restaurant",
-    "subcategory": "Bar & Grill",
-    "address": "Quickmatt Kiambu Rd",
-    "landmark": "Quickmatt",
-    "phone": "+254112714738",
-    "lat": -1.20291,
-    "lng": 36.8332,
-    "hours": null,
-    "status": "Active"
+    "status": "Active",
+    "area": "Kiambu Town"
   }
 ]
