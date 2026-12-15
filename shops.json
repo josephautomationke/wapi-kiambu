@@ -1,0 +1,1662 @@
+{
+ "sample": false,
+ "shops": [
+  {
+   "name": "Slimjoe Mpesa and Electronics",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town Stage",
+   "lat": -1.170631,
+   "lng": 36.827716,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "7AM-7:30PM",
+   "categories": [
+    "electricals",
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Fredstar",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170692,
+   "lng": 36.827871,
+   "whatsapp": "254710712005",
+   "phone": "+254710712005",
+   "hours": "8AM-5PM",
+   "categories": [
+    "electricals",
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Summer Land Technical Services",
+   "town": "Kiambu Town",
+   "landmark": "Summer Building",
+   "lat": -1.170071,
+   "lng": 36.828078,
+   "whatsapp": "254724588951",
+   "phone": "+254724588951",
+   "hours": "7AM-8PM",
+   "categories": [
+    "electricals",
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Mothua Electronics Shop",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170475,
+   "lng": 36.827821,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "electricals",
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Shakers Electricals",
+   "town": "Kiambu Town",
+   "landmark": "Marasa House",
+   "lat": -1.169831,
+   "lng": 36.827738,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "electricals"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Pekiwe Electricals",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170034,
+   "lng": 36.827665,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "electricals"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Loft Tech Cyber",
+   "town": "Kiambu Town",
+   "landmark": "Near Jubilee Stalls",
+   "lat": -1.170465,
+   "lng": 36.827776,
+   "whatsapp": "254707702802",
+   "phone": "+254707702802",
+   "hours": "7AM-9PM",
+   "categories": [
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Mbt Electronics (Safaricom Shop)",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Stage",
+   "lat": -1.171058,
+   "lng": 36.828034,
+   "whatsapp": "254722399386",
+   "phone": "+254722399386",
+   "hours": "8AM-9PM",
+   "categories": [
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Cesscom Wireless Ltd",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls",
+   "lat": -1.170511,
+   "lng": 36.828019,
+   "whatsapp": "254710795582",
+   "phone": "+254710795582",
+   "hours": "7:30AM-8PM",
+   "categories": [
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Smart Phones Haven",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls",
+   "lat": -1.169158,
+   "lng": 36.826955,
+   "whatsapp": "254700795582",
+   "phone": "+254700795582",
+   "hours": "7:30AM-8PM",
+   "categories": [
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Gift Electricals",
+   "town": "Ndumberi",
+   "landmark": "Pefto Hardware Ndumberi",
+   "lat": -1.164129,
+   "lng": 36.82311,
+   "whatsapp": "254714997029",
+   "phone": "+254714997029",
+   "hours": "8AM-9PM",
+   "categories": [
+    "electricals",
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Jadon V Electricals",
+   "town": "Ndumberi",
+   "landmark": "Kamindi Apartments",
+   "lat": -1.1645,
+   "lng": 36.8235,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "electricals",
+    "phones"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Cleanshelf Supermarket",
+   "town": "Kiambu Town",
+   "landmark": "Opposite Freemart / Jubilee Stalls",
+   "lat": -1.170044,
+   "lng": 36.827154,
+   "whatsapp": "254110090582",
+   "phone": "+254110090582",
+   "hours": "7AM-9:30PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Naivas Supermarket",
+   "town": "Ndumberi",
+   "landmark": "Near Kiambu Mall / Kiambu Town",
+   "lat": -1.164937,
+   "lng": 36.824226,
+   "whatsapp": null,
+   "phone": "+254208000894",
+   "hours": "8AM-8:30PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Mall",
+   "town": "Ndumberi",
+   "landmark": "Kiambu Town Centre",
+   "lat": -1.1655,
+   "lng": 36.8245,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-9PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Quickmart Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town",
+   "lat": -1.171,
+   "lng": 36.828,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-9PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kamindi Supermarket",
+   "town": "Kiambu Town",
+   "landmark": "Opposite Hazazend Beauty Parlour",
+   "lat": -1.170475,
+   "lng": 36.827982,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-9PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Market Wholesalers",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Market",
+   "lat": -1.168945,
+   "lng": 36.827153,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "6AM-6PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Biashara St Wholesalers",
+   "town": "Kiambu Town",
+   "landmark": "Along Biashara St",
+   "lat": -1.1705,
+   "lng": 36.8278,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "7AM-7PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Level 5 Hospital",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Law Courts / Kiambu Town",
+   "lat": -1.171321,
+   "lng": 36.830251,
+   "whatsapp": "254720261164",
+   "phone": "+254720261164",
+   "hours": "24 Hours",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Specialists Doctors Plaza",
+   "town": "Kiambu Town",
+   "landmark": "Opposite Level 5 Hospital",
+   "lat": -1.172213,
+   "lng": 36.829689,
+   "whatsapp": "254707262948",
+   "phone": "+254707262948",
+   "hours": "9AM-5PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kingsleay Medical Services",
+   "town": "Kiambu Town",
+   "landmark": "Corner Arcade",
+   "lat": -1.168777,
+   "lng": 36.827315,
+   "whatsapp": "254721179129",
+   "phone": "+254721179129",
+   "hours": "8AM-8PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "St Mark Medical Clinic",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170146,
+   "lng": 36.82754,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "6AM-8PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Bethel Child Clinic",
+   "town": "Kiambu Town",
+   "landmark": "Esther Njori Towers",
+   "lat": -1.169569,
+   "lng": 36.82687,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-6PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Eye and ENT Clinic",
+   "town": "Kiambu Town",
+   "landmark": "Near Level 5 Hospital",
+   "lat": -1.171036,
+   "lng": 36.830436,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8:30AM-4PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Equity Afia Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "Pongezi Plaza",
+   "lat": -1.1702,
+   "lng": 36.8274,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-6PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Saint Bridget Hospital",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town",
+   "lat": -1.171,
+   "lng": 36.829,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "24 Hours",
+   "categories": [
+    "clinic"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Trendz Fashion",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls",
+   "lat": -1.170543,
+   "lng": 36.827869,
+   "whatsapp": "254722604999",
+   "phone": "+254722604999",
+   "hours": "10AM-7PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Runjuest Cloth Shop",
+   "town": "Kiambu Town",
+   "landmark": "Bishop Njenga Complex",
+   "lat": -1.170629,
+   "lng": 36.827911,
+   "whatsapp": "254721251834",
+   "phone": "+254721251834",
+   "hours": "8AM-6:30PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": true
+  },
+  {
+   "name": "City Boutique",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls",
+   "lat": -1.170573,
+   "lng": 36.827973,
+   "whatsapp": "254705499235",
+   "phone": "+254705499235",
+   "hours": "8AM-6PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Meek Merchandise",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170458,
+   "lng": 36.827779,
+   "whatsapp": "254720528044",
+   "phone": "+254720528044",
+   "hours": "8AM-8PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Jubilee Stalls Baby Clothing",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls",
+   "lat": -1.170504,
+   "lng": 36.827842,
+   "whatsapp": "254728403897",
+   "phone": "+254728403897",
+   "hours": "8AM-7:30PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Mitumba Market",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Market",
+   "lat": -1.169,
+   "lng": 36.8271,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "7AM-7PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Hazazend Beauty Parlour",
+   "town": "Kiambu Town",
+   "landmark": "Kamindi Supermarket",
+   "lat": -1.170475,
+   "lng": 36.827982,
+   "whatsapp": "254703352737",
+   "phone": "+254703352737",
+   "hours": "9AM-7:30PM",
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Delaine Beauty",
+   "town": "Kiambu Town",
+   "landmark": "St James Complex",
+   "lat": -1.170418,
+   "lng": 36.828187,
+   "whatsapp": "254721575723",
+   "phone": "+254721575723",
+   "hours": "8AM-7PM",
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kate Beauty Salon",
+   "town": "Kiambu Town",
+   "landmark": "Kairithu House",
+   "lat": -1.17018,
+   "lng": 36.828167,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Wa Mungai Salon",
+   "town": "Kiambu Town",
+   "landmark": "Kairithu House",
+   "lat": -1.170143,
+   "lng": 36.828137,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Marwa Salon",
+   "town": "Kiambu Town",
+   "landmark": "Opposite Hospital",
+   "lat": -1.170308,
+   "lng": 36.828198,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Signature Salon",
+   "town": "Kiambu Town",
+   "landmark": "Freb Pharmaceuticals",
+   "lat": -1.17016,
+   "lng": 36.82814,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Wairimu Salon",
+   "town": "Kiambu Town",
+   "landmark": "Summer Building",
+   "lat": -1.170148,
+   "lng": 36.828135,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "beauty"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Equity Bank Kiambu Branch",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Municipality Office",
+   "lat": -1.170251,
+   "lng": 36.827428,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-4:30PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": true
+  },
+  {
+   "name": "KCB Kiambu Branch",
+   "town": "Kiambu Town",
+   "landmark": "KCB Building",
+   "lat": -1.172268,
+   "lng": 36.829964,
+   "whatsapp": null,
+   "phone": "+254662022746",
+   "hours": "9AM-5PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Cooperative Bank Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "VAM Plaza",
+   "lat": -1.170815,
+   "lng": 36.827836,
+   "whatsapp": null,
+   "phone": "+254203523735",
+   "hours": "9AM-5PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": true
+  },
+  {
+   "name": "K-Unity SACCO",
+   "town": "Kiambu Town",
+   "landmark": "K-Unity Building",
+   "lat": -1.1705,
+   "lng": 36.8278,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-4PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Absa Bank Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "Near KCB",
+   "lat": -1.1708,
+   "lng": 36.8279,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8:30AM-4PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Maclicks Agrovet",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town",
+   "lat": -1.171716,
+   "lng": 36.829059,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "agrovet"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Chemist Laboratory and Agrovet",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170213,
+   "lng": 36.827686,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "agrovet",
+    "pharmacy"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Waruires Chemist",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town",
+   "lat": -1.169077,
+   "lng": 36.826972,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Peflo Hardware",
+   "town": "Kiambu Town",
+   "landmark": "Peflo Centre",
+   "lat": -1.170478,
+   "lng": 36.827787,
+   "whatsapp": "254700269406",
+   "phone": "+254700269406",
+   "hours": "8AM-6PM",
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Makanja Enterprises Ltd",
+   "town": "Kiambu Town",
+   "landmark": "Opposite Equity Bank",
+   "lat": -1.170004,
+   "lng": 36.82774,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "7AM-6PM",
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Miracle Timberyard",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170748,
+   "lng": 36.827798,
+   "whatsapp": "254708877853",
+   "phone": "+254708877853",
+   "hours": "9AM-5PM",
+   "categories": [
+    "hardware"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Pluma Plumbing Materials",
+   "town": "Kiambu Town",
+   "landmark": "Behind Freb Pharma",
+   "lat": -1.170132,
+   "lng": 36.828187,
+   "whatsapp": "254722971309",
+   "phone": "+254722971309",
+   "hours": "8AM-6:30PM",
+   "categories": [
+    "plumbing",
+    "hardware"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Electricals",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.16986,
+   "lng": 36.827888,
+   "whatsapp": "254721579641",
+   "phone": "+254721579641",
+   "hours": "8AM-7PM",
+   "categories": [
+    "hardware",
+    "electricals"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Terrazo Materials Ltd",
+   "town": "Kiambu Town",
+   "landmark": "Near Peflo",
+   "lat": -1.170405,
+   "lng": 36.827535,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "hardware"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Dylarene Traders",
+   "town": "Kiambu Town",
+   "landmark": "Near Biashara St",
+   "lat": -1.170729,
+   "lng": 36.828074,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Pefto Hardware Ndumberi",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi Centre",
+   "lat": -1.164511,
+   "lng": 36.823464,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Rehoboth Gen Hardware",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi Rd",
+   "lat": -1.1645,
+   "lng": 36.8235,
+   "whatsapp": "254720110742",
+   "phone": "+254720110742",
+   "hours": null,
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Hero General Merchant",
+   "town": "Kiambu Town",
+   "landmark": "Biashara St",
+   "lat": -1.1706,
+   "lng": 36.8278,
+   "whatsapp": "254722892383",
+   "phone": "+254722892383",
+   "hours": null,
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Emirates Sports Lounge",
+   "town": "Kiambu Town",
+   "landmark": "Biashara St",
+   "lat": -1.172648,
+   "lng": 36.830592,
+   "whatsapp": "254726142995",
+   "phone": "+254726142995",
+   "hours": null,
+   "categories": [
+    "drinks"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Ozone Resort Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Police Station",
+   "lat": -1.173063,
+   "lng": 36.83136,
+   "whatsapp": "254735150827",
+   "phone": "+254735150827",
+   "hours": null,
+   "categories": [
+    "drinks"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Reymark Rooftop Lounge",
+   "town": "Kiambu Town",
+   "landmark": "Reymark Hotel",
+   "lat": -1.168961,
+   "lng": 36.827118,
+   "whatsapp": "254727126516",
+   "phone": "+254727126516",
+   "hours": null,
+   "categories": [
+    "drinks"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Falcons View Delicacies",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls",
+   "lat": -1.170481,
+   "lng": 36.827781,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "6AM-9PM",
+   "categories": [
+    "food"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Muhonja Bar and Restaurant",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd",
+   "lat": -1.171057,
+   "lng": 36.828038,
+   "whatsapp": "254748674217",
+   "phone": "+254748674217",
+   "hours": "9AM-5PM",
+   "categories": [
+    "food"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Renzo Coffee Shop",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd",
+   "lat": -1.171059,
+   "lng": 36.828038,
+   "whatsapp": "254742068796",
+   "phone": "+254742068796",
+   "hours": "7AM-12AM",
+   "categories": [
+    "food"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Hatchers Inn Kiambu Road",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd",
+   "lat": -1.171164,
+   "lng": 36.828198,
+   "whatsapp": "254710417677",
+   "phone": "+254710417677",
+   "hours": "9AM-5PM",
+   "categories": [
+    "food"
+   ],
+   "verified": true
+  },
+  {
+   "name": "Kiambu Pharmacy",
+   "town": "Kiambu Town",
+   "landmark": "KGGI House, Kiambu Rd",
+   "lat": -1.1725889,
+   "lng": 36.830405,
+   "whatsapp": "254722311890",
+   "phone": "+254722311890",
+   "hours": "9AM-5PM",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Plains Chemist",
+   "town": "Kiambu Town",
+   "landmark": "Keigi House, Kiambu Rd",
+   "lat": -1.172724,
+   "lng": 36.8305975,
+   "whatsapp": "254722152767",
+   "phone": "+254722152767",
+   "hours": "6AM-10PM",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Mercury Pharmaceuticals Kenya",
+   "town": "Kiambu Town",
+   "landmark": "Murutani House, Biashara Rd",
+   "lat": -1.1710594,
+   "lng": 36.8280224,
+   "whatsapp": "254722240790",
+   "phone": "+254722240790",
+   "hours": "24 Hours",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Plaints Chemist Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town stage",
+   "lat": -1.1680264,
+   "lng": 36.8257699,
+   "whatsapp": "254778385118",
+   "phone": "+254778385118",
+   "hours": "7AM-10PM",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Pikei Chemist",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Town stage",
+   "lat": -1.167775,
+   "lng": 36.8260314,
+   "whatsapp": "254774429846",
+   "phone": "+254774429846",
+   "hours": "7AM-12AM",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Freb Pharmaceuticals",
+   "town": "Kiambu Town",
+   "landmark": "Opposite Mother & Child Hospital",
+   "lat": -1.1702721,
+   "lng": 36.8282027,
+   "whatsapp": "254722860075",
+   "phone": "+254722860075",
+   "hours": "7AM-6:45PM",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Lawine Chemist",
+   "town": "Ndumberi",
+   "landmark": "Biashara St, near Kiambu Mall",
+   "lat": -1.1646049,
+   "lng": 36.8242464,
+   "whatsapp": "254723765248",
+   "phone": "+254723765248",
+   "hours": "7AM-10PM",
+   "categories": [
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Nekom Pharmacy and Laboratory",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi Road",
+   "lat": -1.1605837,
+   "lng": 36.8207896,
+   "whatsapp": null,
+   "phone": "+254141340804",
+   "hours": "9AM-10PM",
+   "categories": [
+    "pharmacy",
+    "clinic"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Joy Luck Group Hardware & General Merchandise",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd",
+   "lat": -1.1725475,
+   "lng": 36.8303545,
+   "whatsapp": "254728347504",
+   "phone": "+254728347504",
+   "hours": "7AM-6PM",
+   "categories": [
+    "hardware",
+    "plumbing",
+    "paint"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Yash Hardware & Paints",
+   "town": "Ndumberi",
+   "landmark": "Kiambu-Ndumberi Rd",
+   "lat": -1.1652713,
+   "lng": 36.8239631,
+   "whatsapp": "254703126964",
+   "phone": "+254703126964",
+   "hours": "8AM-5:30PM",
+   "categories": [
+    "hardware",
+    "paint",
+    "plumbing"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Jambogi Timberyard & Hardware",
+   "town": "Ndumberi",
+   "landmark": "Veterinary Rd, Ndumberi",
+   "lat": -1.1538356,
+   "lng": 36.8063691,
+   "whatsapp": "254726237536",
+   "phone": "+254726237536",
+   "hours": "7AM-5PM",
+   "categories": [
+    "hardware"
+   ],
+   "verified": false
+  },
+  {
+   "name": "KPipes and Fittings",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi Road",
+   "lat": -1.156671,
+   "lng": 36.8151969,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "7AM-6PM",
+   "categories": [
+    "plumbing",
+    "hardware"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Davis Mini Hardware",
+   "town": "Ndumberi",
+   "landmark": "Opposite Ndumberi Chief Camp",
+   "lat": -1.1517303,
+   "lng": 36.8060311,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "hardware"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Maish Electronics",
+   "town": "Kiambu Town",
+   "landmark": "Near Kiambu Primary",
+   "lat": -1.1696606,
+   "lng": 36.8281619,
+   "whatsapp": "254768883086",
+   "phone": "+254768883086",
+   "hours": "7:30AM-9PM",
+   "categories": [
+    "phones",
+    "electricals"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Brayo Electronics",
+   "town": "Kiambu Town",
+   "landmark": "Next to Kiambu Primary",
+   "lat": -1.1696376,
+   "lng": 36.8279502,
+   "whatsapp": "254736755149",
+   "phone": "+254736755149",
+   "hours": "8AM-10PM",
+   "categories": [
+    "phones",
+    "electricals"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Robert Electronics",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Town",
+   "lat": -1.1691408,
+   "lng": 36.8272104,
+   "whatsapp": "254723061481",
+   "phone": "+254723061481",
+   "hours": "8AM-9PM",
+   "categories": [
+    "phones",
+    "electricals"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Kevwatt Electrical and Electronics Solution",
+   "town": "Ndumberi",
+   "landmark": "The Address Shopping Mall",
+   "lat": -1.1628573,
+   "lng": 36.8222364,
+   "whatsapp": "254742191233",
+   "phone": "+254742191233",
+   "hours": "8AM-11PM",
+   "categories": [
+    "electricals"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Kamindi Selfridges Supermarket",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Town",
+   "lat": -1.17183,
+   "lng": 36.829075,
+   "whatsapp": "254734110000",
+   "phone": "+254734110000",
+   "hours": "9AM-5PM",
+   "categories": [
+    "groceries"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Jeffers Salon & Barber Shop",
+   "town": "Kiambu Town",
+   "landmark": "Intercity House, Kiambu Rd",
+   "lat": -1.1704118,
+   "lng": 36.8278542,
+   "whatsapp": "254724910440",
+   "phone": "+254724910440",
+   "hours": "9AM-8PM",
+   "categories": [
+    "beauty"
+   ],
+   "verified": false
+  },
+  {
+   "name": "NRM Hair Studio",
+   "town": "Kiambu Town",
+   "landmark": "Joy Arcade, Kiambu Rd",
+   "lat": -1.1730526,
+   "lng": 36.8309946,
+   "whatsapp": "254716834219",
+   "phone": "+254716834219",
+   "hours": "8AM-8PM",
+   "categories": [
+    "beauty"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Salvardos Executive Barbershop & Beauty Salon",
+   "town": "Kiambu Town",
+   "landmark": "Ground Floor Shop D5",
+   "lat": -1.1686605,
+   "lng": 36.8262409,
+   "whatsapp": "254720357011",
+   "phone": "+254720357011",
+   "hours": "8AM-5PM",
+   "categories": [
+    "beauty"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Luxxe Barber & Beauty Spa",
+   "town": "Kiambu Town",
+   "landmark": "Biashara St",
+   "lat": -1.1699401,
+   "lng": 36.82712,
+   "whatsapp": "254793825091",
+   "phone": "+254793825091",
+   "hours": "8AM-10PM",
+   "categories": [
+    "beauty"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Style Fix Salon, Beauty Parlour & Barber",
+   "town": "Kiambu Town",
+   "landmark": "Along Biashara Rd",
+   "lat": -1.1700944,
+   "lng": 36.8270055,
+   "whatsapp": "254724884005",
+   "phone": "+254724884005",
+   "hours": "24 Hours",
+   "categories": [
+    "beauty"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Keton Beauty Options",
+   "town": "Ndumberi",
+   "landmark": "Inside Kiambu Mall",
+   "lat": -1.1648686,
+   "lng": 36.8245795,
+   "whatsapp": "254722381629",
+   "phone": "+254722381629",
+   "hours": "8:30AM-7:30PM",
+   "categories": [
+    "cosmetics"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Tewanfa Beauty Shop & Cosmetics",
+   "town": "Kiambu Town",
+   "landmark": "Route 122 Stage, Shop T10",
+   "lat": -1.1668411,
+   "lng": 36.8255646,
+   "whatsapp": "254735955379",
+   "phone": "+254735955379",
+   "hours": "8AM-6PM",
+   "categories": [
+    "cosmetics"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Kiambu Beauty Point Cosmetics",
+   "town": "Kiambu Town",
+   "landmark": "Market Rd",
+   "lat": -1.16946,
+   "lng": 36.8267874,
+   "whatsapp": "254725588672",
+   "phone": "+254725588672",
+   "hours": "8AM-9PM",
+   "categories": [
+    "cosmetics"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Pandora Beauty Shop",
+   "town": "Kiambu Town",
+   "landmark": "Jubilee Stalls, Shop C-04, Biashara St",
+   "lat": -1.1704004,
+   "lng": 36.827873,
+   "whatsapp": "254727597304",
+   "phone": "+254727597304",
+   "hours": "8AM-10PM",
+   "categories": [
+    "cosmetics"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Niqqs Designer Perfume and M-Pesa Shop",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi",
+   "lat": -1.1631819,
+   "lng": 36.8227823,
+   "whatsapp": "254708414919",
+   "phone": "+254708414919",
+   "hours": "7AM-9PM",
+   "categories": [
+    "cosmetics"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Korean Kosmetics Kenya",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd, east of town centre",
+   "lat": -1.1744108,
+   "lng": 36.8327056,
+   "whatsapp": "254700113945",
+   "phone": "+254700113945",
+   "hours": "9AM-5:30PM",
+   "categories": [
+    "cosmetics"
+   ],
+   "verified": false
+  },
+  {
+   "name": "The Rapha Bake & Brew Garden",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Town",
+   "lat": -1.1719353,
+   "lng": 36.825332,
+   "whatsapp": "254793323114",
+   "phone": "+254793323114",
+   "hours": "6AM-10PM",
+   "categories": [
+    "food"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Derby Restaurant",
+   "town": "Kiambu Town",
+   "landmark": "Biashara St",
+   "lat": -1.1730059,
+   "lng": 36.8310762,
+   "whatsapp": "254792981907",
+   "phone": "+254792981907",
+   "hours": "24 Hours",
+   "categories": [
+    "food"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Tamu Bites",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd",
+   "lat": -1.1725475,
+   "lng": 36.8303545,
+   "whatsapp": "254702086895",
+   "phone": "+254702086895",
+   "hours": "24 Hours",
+   "categories": [
+    "food"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Papette Inn",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Town",
+   "lat": -1.176817,
+   "lng": 36.8195491,
+   "whatsapp": "254725741811",
+   "phone": "+254725741811",
+   "hours": "8AM-9PM",
+   "categories": [
+    "food"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Ndumberi Stage Bar & Restaurant",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi Stage",
+   "lat": -1.1518314,
+   "lng": 36.8054473,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-9:30PM",
+   "categories": [
+    "food",
+    "drinks"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Dash Tavern Lounge",
+   "town": "Kiambu Town",
+   "landmark": "Kangangi Market",
+   "lat": -1.1675107,
+   "lng": 36.8272065,
+   "whatsapp": "254729917435",
+   "phone": "+254729917435",
+   "hours": "24 Hours",
+   "categories": [
+    "drinks",
+    "food"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Kiambu Medical Centre",
+   "town": "Kiambu Town",
+   "landmark": "Keigi House, opposite Level 5 Hospital",
+   "lat": -1.1725834,
+   "lng": 36.8303932,
+   "whatsapp": "254722311890",
+   "phone": "+254722311890",
+   "hours": "7AM-8PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Bliss Medical Centre Kiambu",
+   "town": "Kiambu Town",
+   "landmark": "Police Lane",
+   "lat": -1.1726167,
+   "lng": 36.8317447,
+   "whatsapp": "254780328415",
+   "phone": "+254780328415",
+   "hours": "9AM-6PM",
+   "categories": [
+    "clinic"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Ndumberi Clinical Services",
+   "town": "Ndumberi",
+   "landmark": "Ndumberi",
+   "lat": -1.157606,
+   "lng": 36.8111026,
+   "whatsapp": "254718426028",
+   "phone": "+254718426028",
+   "hours": "24 Hours",
+   "categories": [
+    "clinic"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Pefa Mercy Medical Centre",
+   "town": "Ndumberi",
+   "landmark": "Next to Youth Polytechnic, Ndumberi",
+   "lat": -1.1550298,
+   "lng": 36.8040538,
+   "whatsapp": "254725891041",
+   "phone": "+254725891041",
+   "hours": "9AM-5PM",
+   "categories": [
+    "clinic",
+    "pharmacy"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Think Twice Second Hand Clothes",
+   "town": "Kiambu Town",
+   "landmark": "VAM Plaza, Kiambu Rd",
+   "lat": -1.1712799,
+   "lng": 36.828146,
+   "whatsapp": "254723734956",
+   "phone": "+254723734956",
+   "hours": "9AM-5PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Sole Safi Mtumba Shoes",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Rd",
+   "lat": -1.1710573,
+   "lng": 36.8280361,
+   "whatsapp": "254799919473",
+   "phone": "+254799919473",
+   "hours": "8:30AM-7PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Bloom & Bow",
+   "town": "Kiambu Town",
+   "landmark": "Empire Square, Kiambu Rd",
+   "lat": -1.1687027,
+   "lng": 36.826457,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "9AM-11PM",
+   "categories": [
+    "clothes"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Dimkes Sacco",
+   "town": "Kiambu Town",
+   "landmark": "Bishop Magua House",
+   "lat": -1.1709649,
+   "lng": 36.8284469,
+   "whatsapp": "254710880475",
+   "phone": "+254710880475",
+   "hours": "8AM-5PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Ukristo Na Ufanisi Sacco",
+   "town": "Kiambu Town",
+   "landmark": "Kikinga House, Kiambu Rd",
+   "lat": -1.1722292,
+   "lng": 36.8297332,
+   "whatsapp": "254716761835",
+   "phone": "+254716761835",
+   "hours": "8:30AM-4:30PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Kidapu Sacco",
+   "town": "Kiambu Town",
+   "landmark": "Kikinga House, 6th floor",
+   "lat": -1.172234,
+   "lng": 36.8297285,
+   "whatsapp": null,
+   "phone": null,
+   "hours": "8AM-5PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Ollin Sacco",
+   "town": "Kiambu Town",
+   "landmark": "Limuru Rd",
+   "lat": -1.1707959,
+   "lng": 36.8281826,
+   "whatsapp": "254798610926",
+   "phone": "+254798610926",
+   "hours": "8AM-4PM",
+   "categories": [
+    "bank"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Felison Agrovet",
+   "town": "Kiambu Town",
+   "landmark": "Ann's Arcade, Kiambu Rd",
+   "lat": -1.173178,
+   "lng": 36.8313286,
+   "whatsapp": "254729223746",
+   "phone": "+254729223746",
+   "hours": "8AM-5PM",
+   "categories": [
+    "agrovet"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Brilliance House Agrovet",
+   "town": "Kiambu Town",
+   "landmark": "Biashara St",
+   "lat": -1.1710437,
+   "lng": 36.8280228,
+   "whatsapp": "254111847294",
+   "phone": "+254111847294",
+   "hours": "7AM-9PM",
+   "categories": [
+    "agrovet"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Sepros Limited",
+   "town": "Kiambu Town",
+   "landmark": "Peflo Centre, Kiambu Rd",
+   "lat": -1.1703818,
+   "lng": 36.8274098,
+   "whatsapp": "254721843872",
+   "phone": "+254721843872",
+   "hours": "7:30AM-6:30PM",
+   "categories": [
+    "agrovet"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Sunrise Agrovet Supplies",
+   "town": "Kiambu Town",
+   "landmark": "Kiambu Town",
+   "lat": -1.1767612,
+   "lng": 36.8215825,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "agrovet"
+   ],
+   "verified": false
+  },
+  {
+   "name": "Ndumberi Agrovet",
+   "town": "Ndumberi",
+   "landmark": "Danjo House, Ndumberi",
+   "lat": -1.1514627,
+   "lng": 36.8049454,
+   "whatsapp": null,
+   "phone": null,
+   "hours": null,
+   "categories": [
+    "agrovet"
+   ],
+   "verified": false
+  }
+ ]
+}
