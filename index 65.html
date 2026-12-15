@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wapi Kiambu – find a shop near you</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&display=swap">
+<style>
+:root{--bg:#f3f6f4;--card:#fff;--ink:#14231c;--mute:#5a6b62;--line:#d9e2dc;--green:#0f6b4a;--on-green:#fff;--sun:#f2b705;--chip:#e4ede8;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1713;--card:#16241d;--ink:#e8f1ec;--mute:#93a79c;--line:#27382f;--green:#3fbf8a;--on-green:#08140e;--sun:#f2b705;--chip:#1f3128}}
+:root[data-theme="dark"]{--bg:#0e1713;--card:#16241d;--ink:#e8f1ec;--mute:#93a79c;--line:#27382f;--green:#3fbf8a;--on-green:#08140e;--sun:#f2b705;--chip:#1f3128}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Bricolage Grotesque",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.45}
+main{max-width:560px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:2rem;line-height:1.1;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--mute);margin:0 0 16px}
+.sample{background:var(--sun);color:#14231c;border-radius:8px;padding:8px 12px;font-size:.85rem;margin-bottom:16px}
+.search{display:flex;gap:8px}
+input[type=search]{flex:1;font:inherit;font-size:1.05rem;padding:14px 14px;border:2px solid var(--ink);border-radius:10px;background:var(--card);color:var(--ink);min-width:0}
+input[type=search]:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+button.go{font:inherit;font-weight:700;background:var(--green);color:var(--on-green);border:0;border-radius:10px;padding:0 18px;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.chip{font:inherit;font-size:.9rem;background:var(--chip);color:var(--ink);border:1px solid transparent;border-radius:999px;padding:7px 13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.label{font-size:.85rem;color:var(--mute);margin:14px 0 0}
+.msg{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:14px;color:var(--mute)}
+.shop{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--green);border-radius:10px;padding:14px;margin:12px 0}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.shop h3{margin:0;font-size:1.15rem}
+.dist{font-weight:700;white-space:nowrap}
+.where{color:var(--mute);margin:2px 0 8px;font-size:.92rem}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.tag{font-size:.78rem;background:var(--chip);border-radius:6px;padding:2px 8px}
+.act{display:flex;gap:8px}
+.act a{flex:1;text-align:center;text-decoration:none;font-weight:700;font-size:.92rem;padding:10px 6px;border-radius:8px;border:2px solid var(--ink);color:var(--ink)}
+.act a.wa{flex:2;background:var(--green);border-color:var(--green);color:var(--on-green)}
+.foot{color:var(--mute);font-size:.8rem;margin-top:24px}
+</style>
+</head>
+<body>
+<main>
+<h1>Wapi Kiambu</h1>
+<p class="sub">Search what you need. See the nearest shops that sell it.</p>
+<div class="sample">Prototype with sample shops. Names, numbers and pins are made up.</div>
+
+<form class="search" id="f" onsubmit="return false" role="search">
+<input type="search" id="q" placeholder="Try: bulb, charger, panadol, tap" aria-label="What do you need?" autocomplete="off">
+<button class="go" id="go" type="button">Search</button>
+</form>
+
+<div class="row" id="areas" role="group" aria-label="Where are you">
+<button class="chip" data-a="me" aria-pressed="false">Use my location</button>
+<button class="chip" data-a="kiambu" aria-pressed="true">Kiambu town</button>
+<button class="chip" data-a="ndumberi" aria-pressed="false">Ndumberi</button>
+</div>
+
+<div class="row" id="cats" role="group" aria-label="Browse by shop type"></div>
+
+<p class="label" id="status"></p>
+<div id="out"></div>
+<p class="foot">Shops may not have every item in stock. Tap WhatsApp or Call to ask before you go.</p>
+</main>
+
+<script>
+var CENTERS={kiambu:{lat:-1.1705,lng:36.8278,name:"Kiambu town"},ndumberi:{lat:-1.1648,lng:36.8238,name:"Ndumberi"}};
+var SHOPS=[];
+var CATS={hardware:"Hardware",electricals:"Electricals",plumbing:"Plumbing",paint:"Paint",phones:"Phone accessories",pharmacy:"Pharmacy",agrovet:"Agrovet",groceries:"Groceries",clinic:"Clinics & hospitals",clothes:"Clothes",beauty:"Salons & barbers",bank:"Banks & SACCOs",food:"Restaurants",drinks:"Lounges"};
+var WORDS={
+electricals:["bulb","bulbs","socket","sockets","switch","extension","cable","wire","wiring","fuse","tube light","led","lamp","battery","torch"],
+hardware:["nail","nails","hammer","screw","screws","padlock","lock","cement","iron sheet","spanner","saw","drill","hinge","bolt","wheelbarrow","timber","tiles"],
+plumbing:["tap","taps","pipe","pipes","leaking","sink","toilet","tank","valve","shower"],
+paint:["paint","brush","roller","thinner","varnish","primer"],
+phones:["charger","earphones","earphone","earbuds","screen protector","phone case","cover","power bank","usb","phone","airtime","laptop"],
+pharmacy:["panadol","medicine","painkiller","bandage","plaster","syrup","antibiotic","pharmacy","vitamins","sanitary"],
+agrovet:["fertilizer","seeds","animal feed","dairy meal","pesticide","spray","chicken","cow","napier","maize seed"],
+groceries:["sugar","flour","unga","milk","bread","rice","cooking oil","soap","eggs","tea","school uniform"],
+clinic:["doctor","clinic","hospital","dentist","eye clinic","checkup","child clinic"],
+clothes:["dress","shirt","trouser","trousers","shoes","clothes","mitumba","jacket","baby clothes"],
+beauty:["haircut","salon","braids","barber","kinyozi","manicure","hair"],
+bank:["bank","atm","loan","sacco","deposit"],
+food:["lunch","coffee","breakfast","restaurant","nyama","food"],
+drinks:["beer","lounge","club","drinks"]
+};
+var origin={lat:CENTERS.kiambu.lat,lng:CENTERS.kiambu.lng},areaKey="kiambu",myLoc=null,activeCat=null;
+var $=function(i){return document.getElementById(i)};
+
+function dist(a,b,c,d){var R=6371,t=Math.PI/180,x=(c-a)*t,y=(d-b)*t,
+ h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a*t)*Math.cos(c*t)*Math.sin(y/2)*Math.sin(y/2);
+ return 2*R*Math.asin(Math.sqrt(h))}
+function fmt(km){return km<1?Math.round(km*1000/50)*50+" m":km.toFixed(1)+" km"}
+
+function matchCats(q){
+ q=q.toLowerCase().trim();if(!q)return[];
+ var hit=[];
+ Object.keys(WORDS).forEach(function(c){
+  var ok=CATS[c].toLowerCase().indexOf(q)>-1||WORDS[c].some(function(w){return w===q||q.indexOf(w)>-1||(q.length>2&&w.indexOf(q)===0)});
+  if(ok)hit.push(c)});
+ return hit}
+
+function render(cats,label){
+ var list=SHOPS.filter(function(s){return cats.some(function(c){return s.c.indexOf(c)>-1})});
+ list.forEach(function(s){s.d=dist(origin.lat,origin.lng,s.lat,s.lng)});
+ list.sort(function(a,b){return a.d-b.d});
+ var from=areaKey==="me"?"you":CENTERS[areaKey].name;
+ $("status").textContent=list.length+" shop"+(list.length===1?"":"s")+" for “"+label+"”, closest to "+from+" first";
+ $("out").innerHTML=list.map(function(s){
+  var msg=encodeURIComponent("Hi, do you have "+(label||"this item")+" in stock?");
+  var tags=s.c.map(function(c){return '<span class="tag">'+CATS[c]+'</span>'}).join("");
+  var where=s.a+(s.lm?' · '+s.lm:'')+' · '+(s.h?'Open '+s.h:'Hours not confirmed');
+  var acts=(s.ph?'<a class="wa" href="https://wa.me/'+s.ph+'?text='+msg+'" target="_blank" rel="noopener">Ask on WhatsApp</a>':'')+
+   (s.tel?'<a href="tel:'+s.tel+'">Call</a>':'')+
+   '<a href="https://www.google.com/maps/dir/?api=1&destination='+s.lat+','+s.lng+'" target="_blank" rel="noopener">Directions</a>';
+  return '<article class="shop"><div class="top"><h3>'+s.n+'</h3><span class="dist">'+fmt(s.d)+'</span></div>'+
+  '<p class="where">'+where+'</p><div class="tags">'+tags+'</div><div class="act">'+acts+'</div></article>'}).join("")}
+
+function run(){
+ var q=$("q").value;
+ if(!q.trim()&&!activeCat){$("status").textContent="";$("out").innerHTML='<div class="msg">Type an item above, or pick a shop type.</div>';return}
+ if(activeCat){render([activeCat],CATS[activeCat]);return}
+ var cats=matchCats(q);
+ if(!cats.length){$("status").textContent="";
+  $("out").innerHTML='<div class="msg">We don’t know “'+q.replace(/[<>&"]/g,"")+'” yet. Pick a shop type below, or try a simpler word like “bulb” or “charger”.</div>';return}
+ render(cats,q.trim())}
+
+function setArea(a){
+ areaKey=a;
+ [].forEach.call($("areas").children,function(b){b.setAttribute("aria-pressed",b.dataset.a===a)});
+ origin=a==="me"?myLoc:CENTERS[a];run()}
+
+$("areas").addEventListener("click",function(e){
+ var a=e.target.dataset&&e.target.dataset.a;if(!a)return;
+ if(a!=="me"){setArea(a);return}
+ try{navigator.geolocation.getCurrentPosition(function(p){
+  myLoc={lat:p.coords.latitude,lng:p.coords.longitude};setArea("me")},
+  function(){$("status").textContent="Location is off. Pick Kiambu town or Ndumberi instead."},{timeout:8000})}
+ catch(err){$("status").textContent="Location is not available here. Pick Kiambu town or Ndumberi."}});
+
+$("cats").innerHTML=Object.keys(CATS).map(function(c){return '<button class="chip" data-c="'+c+'" aria-pressed="false">'+CATS[c]+'</button>'}).join("");
+$("cats").addEventListener("click",function(e){
+ var c=e.target.dataset&&e.target.dataset.c;if(!c)return;
+ activeCat=activeCat===c?null:c;
+ [].forEach.call($("cats").children,function(b){b.setAttribute("aria-pressed",b.dataset.c===activeCat)});
+ if(activeCat)$("q").value="";run()});
+
+$("go").addEventListener("click",function(){activeCat=null;
+ [].forEach.call($("cats").children,function(b){b.setAttribute("aria-pressed","false")});run()});
+$("q").addEventListener("keydown",function(e){if(e.key==="Enter"){$("go").click()}});
+$("q").addEventListener("input",function(){if(activeCat){activeCat=null;
+ [].forEach.call($("cats").children,function(b){b.setAttribute("aria-pressed","false")})}});
+fetch("shops.json").then(function(r){return r.json()}).then(function(d){
+ SHOPS=d.shops.map(function(s){return{n:s.name,a:s.town,lm:s.landmark,lat:s.lat,lng:s.lng,ph:s.whatsapp,tel:s.phone,h:s.hours,c:s.categories}});
+ if(!d.sample){document.querySelector(".sample").style.display="none"}
+ run()}).catch(function(){$("out").innerHTML='<div class="msg">Could not load the shop list. Please refresh and try again.</div>'});
+</script>
+</body>
+</html>
